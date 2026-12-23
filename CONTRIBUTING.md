@@ -19,7 +19,7 @@ No se hace push directo a `main` ni a `developer`. GitHub no lo impide en este r
 ## Preparar el entorno
 
 ```bash
-npm ci
+npm install
 npm start
 ```
 
